@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-white text-accent;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+@layer components {
+  .frame-container {
+    @apply max-w-md mx-auto bg-surface rounded-lg border shadow-sm;
+    border-color: rgb(214.3 31.8% 91.4%);
+  }
+  
+  .frame-button {
+    @apply px-4 py-2 rounded-md font-medium transition-colors duration-200;
+  }
+  
+  .frame-button-primary {
+    @apply bg-accent text-white hover:bg-accent/90;
+  }
+  
+  .frame-button-secondary {
+    @apply bg-surface text-accent border hover:bg-muted;
+    border-color: rgb(214.3 31.8% 91.4%);
+  }
+  
+  .progress-indicator {
+    @apply w-full bg-muted rounded-full h-2;
+  }
+  
+  .progress-bar {
+    @apply bg-accent h-2 rounded-full transition-all duration-300;
+  }
+}
